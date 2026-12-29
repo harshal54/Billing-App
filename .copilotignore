@@ -1,0 +1,107 @@
+# Dependencies
+/vendor/
+/node_modules/
+/bower_components/
+
+# Compiled Assets & Build Files
+/public/build/
+/public/hot
+/public/storage
+/public/assets/
+/public/uploads/
+/public/template/
+/public/marketing_website/
+/public/iconss/
+
+# Storage & Cache
+/storage/
+/bootstrap/cache/
+/.phpunit.result.cache
+.phpunit.cache
+
+# Logs
+*.log
+/storage/logs/
+/storage/debugbar/
+
+# Environment & Config
+.env
+.env.*
+!.env.example
+
+# Lock Files
+composer.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Test Coverage
+/coverage/
+/.phpunit.cache
+/clover.xml
+/phpunit.xml
+/.phpunit.result.cache
+
+# Generated Documentation
+/docs/_build/
+/node_modules/
+/.sass-cache
+
+# Migration Files (optional - uncomment if you want to exclude)
+# /database/migrations/
+
+# Stubs & Templates (rarely modified)
+/stubs/
+
+# Large Media Files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.cache
+
+# Generated Files
+public/mix-manifest.json
+public/.htaccess
+
+# Journey Map (project documentation)
+journey-map.md
+
+# Backup Files
+*.backup
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini

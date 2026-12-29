@@ -1,0 +1,363 @@
+@media screen and (max-width: 1440px) {
+
+	.bannerBlog {
+		padding-top: 130px;
+	}
+
+	.ppContentInner {
+		margin-top: 120px;
+	}
+
+	.bannerBlog h2.title_main {
+		top: 20px;
+		transform: rotate(-10deg);
+		font-size: 106px;
+	}
+
+}
+
+
+@media screen and (max-width: 1199px) {
+
+	.headingOuter h2,
+	.bannerBlog h2.title_main {
+		font-size: 96px;
+	}
+}
+
+@media screen and (max-width: 1024px) {
+	.appFeatures_slider {
+		max-width: 90%;
+	}
+
+	.aboutBlog h2 {
+		margin: 0 0 30px 0;
+	}
+
+	.aboutBlog {
+		padding: 50px 0;
+	}
+}
+
+@media screen and (max-width: 991px) {
+	.screen_slider {
+		max-width: 100%;
+	}
+
+	.appFeatures_slider figure {
+		max-width: 100%;
+		margin-bottom: 50px;
+	}
+
+	.appFeatures_slider {
+		max-width: 80%;
+	}
+
+	.appFeatures_slider .features {
+		max-width: 100%;
+		padding-left: 0px;
+	}
+
+	.bannerBlog p {
+		padding: 0;
+	}
+
+	.navbar>.container {
+		align-items: center;
+	}
+
+	.aboutBlog p {
+		margin-bottom: 30px;
+		line-height: 28px;
+		font-size: 16px;
+		font-weight: 400;
+		color: #000;
+	}
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1440px) {
+
+
+	.navbar-toggler {
+		padding: 2px 6px;
+		min-height: 30px;
+		background: #fff;
+	}
+
+	.navbar-toggler:focus {
+		box-shadow: none;
+	}
+
+	.app-icon-slider li {
+		width: 200px;
+	}
+
+
+}
+
+@media screen and (max-width:991px) {
+	.headerBg {
+		background: #fff;
+		padding-top: 15px;
+	}
+
+	.fixed-top .logo img {
+		max-width: 70px;
+	}
+
+	.fixed-top.active .navbar-nav li a {
+		color: #000;
+	}
+
+	.headerFixLogo {
+		display: none;
+	}
+
+	.fixed-top .logo img {
+		display: none;
+	}
+
+	.fixed-top .logo img.headerFixLogo {
+		display: block;
+	}
+
+	.navbar-nav li a {
+		color: #000;
+	}
+
+	.headingOuter h2,
+	.bannerBlog h2.title_main {
+		position: relative;
+		transform: rotate(-10deg);
+		font-size: 76px;
+	}
+
+	.fea-card {
+		font-size: 14px;
+		line-height: 19px;
+	}
+
+	.fea-card h6 {
+		font-size: 16px;
+	}
+	.footerBlog span {
+		font-size: 86px;
+	}
+}
+@media screen and (max-width:992px) {
+.footerBlog span {
+		font-size: 86px;
+	}
+}
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+
+	.aboutBlog h2 {
+		margin: 0 0 30px 0;
+	}
+
+	.featuresBlog h2 {
+		margin: 0 0 30px 0;
+	}
+
+	.featuresBlog .featuresBox h3 {
+		font-size: 18px;
+	}
+
+	.app-icon-slider li {
+		width: 156px;
+	}
+
+
+	.bannerBlog h1 {
+		font-size: 24px;
+		line-height: normal;
+		text-align: center;
+	}
+
+	.bannerBlog span {
+		font-size: 24px;
+		line-height: normal;
+		text-align: center;
+	}
+
+	.appStore,
+	.playStore {
+		margin: 0 0 15px 0;
+	}
+
+	.appStore img,
+	.playStore img {
+		width: 40%;
+		margin-bottom: 20px;
+	}
+
+	.slidImg img {
+		width: 70%;
+	}
+
+	.navbar-toggler {
+		padding: 2px 6px;
+		min-height: 30px;
+		background: #fff;
+		border: none;
+	}
+
+	.navbar-toggler:focus {
+		box-shadow: none;
+	}
+
+	.aboutBlog {
+		padding: 50px 0;
+		padding-top: 120px;
+	}
+
+	.featuresBlog {
+		padding: 50px 0;
+	}
+
+	.downloadAppBlog {
+		padding: 50px 0;
+		text-align: left;
+	}
+
+	.ContactBlog {
+		padding: 50px 0;
+	}
+
+	.ContactBlog h2 {
+		margin: 0 0 40px 0;
+	}
+
+	.downloadAppBlog span img {
+		width: 70%;
+		margin-bottom: 30px;
+	}
+
+	.footerMenu a {
+		font-size: 14px;
+		padding: 8px 5px;
+		display: inline-block;
+	}
+
+
+}
+
+@media screen and (max-width: 767px) {
+
+	.bannerBlog {
+		padding: 150px 0 30px 0;
+		text-align: center;
+	}
+
+	.bannerBlog h4 {
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.bannerBlog h1 {
+		font-size: 22px;
+		line-height: 28px;
+		text-align: center;
+	}
+
+	.bannerBlog span {
+		font-size: 24px;
+		line-height: normal;
+		text-align: center;
+	}
+
+	.appStore,
+	.playStore {
+		margin: 0 0 15px 0;
+	}
+
+	.appStore img,
+	.playStore img {
+		width: 40%;
+		margin-bottom: 20px;
+	}
+
+	.slidImg img {
+		width: 70%;
+	}
+
+	.navbar-toggler {
+		padding: 2px 6px;
+		min-height: 30px;
+		background: #fff;
+		border: none;
+	}
+
+	.navbar-toggler:focus {
+		box-shadow: none;
+	}
+
+	.aboutBlog {
+		padding: 50px 0;
+		padding-top: 110px;
+	}
+
+	.featuresBlog {
+		padding: 50px 0;
+	}
+
+	.downloadAppBlog {
+		padding: 50px 0;
+		text-align: center;
+	}
+
+	.ContactBlog {
+		padding: 50px 0 10px;
+	}
+
+	.ContactBlog h2 {
+		margin: 0 0 40px 0;
+	}
+
+	.downloadAppBlog span img {
+		width: 70%;
+		margin-bottom: 30px;
+	}
+
+	.footerMenu a {
+		font-size: 14px;
+		padding: 8px 5px;
+		display: inline-block;
+	}
+
+	.appFeatures_slider {
+		max-width: 100%;
+	}
+
+	.featuresBlog h2 {
+		margin-bottom: 10px;
+	}
+
+	.app_screens {
+		padding: 50px 0;
+		padding-top: 110px;
+	}
+
+	.feature-cntr-img {
+		display: none;
+	}
+
+	.app-icon-slider li:not(:last-child) {
+		margin: 0 0 15px;
+	}
+
+	.fea-card {
+		width: 100%;
+	}
+
+	.bg-footer .foot-left  img { margin-top: 30px; }
+
+	.bannerBlog, .aboutBlog, .featuresBlog, .app_screens {
+		border-radius: 0 0 50px 50px;
+	}
+
+	.fixed-top.active .logo img {
+	max-width: 40px;
+}
+	
+}
